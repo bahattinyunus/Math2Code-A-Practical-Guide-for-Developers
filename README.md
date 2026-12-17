@@ -100,7 +100,7 @@ Math2Code/
 └── 📜 requirements.txt       # Projenin çalışması için gereken bağımlılıklar
 ```
 
-## � Kurulum ve Başlangıç
+## • Kurulum ve Başlangıç
 
 Bu dijital matematik kütüphanesini yerel makinenize kurmak ve deneyimlemeye başlamak için aşağıdaki adımları izleyin:
 
